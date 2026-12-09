@@ -817,7 +817,7 @@ async function registerWithPassword(event){
  const confirmPassword=inputValueById('signup-password-confirm');
  if(!email||!mobile||!password||!confirmPassword){showSignupMessage('Please complete all required fields.');return;}
  if(mobile.length<7||mobile.length>15){showSignupMessage('Enter a valid mobile number.');return;}
- if(countryCode==='+234'&&mobile.startsWith('0'))mobile=mobile.slice(1);
+ if(countryCode==='+27'&&mobile.startsWith('0'))mobile=mobile.slice(1);
  const phone=(countryCode+mobile).replace(/\s+/g,'');
  if(password.length<8){showSignupMessage('Your password must contain at least 8 characters.');return;}
  if(password!==confirmPassword){showSignupMessage('The passwords do not match.');return;}
